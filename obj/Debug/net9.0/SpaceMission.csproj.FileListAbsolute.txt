@@ -1,0 +1,14 @@
+C:\Users\zerko\Documents\Codex\2026-05-11\files-mentioned-by-the-user-space\SpaceMission\bin\Debug\net9.0\SpaceMission.exe
+C:\Users\zerko\Documents\Codex\2026-05-11\files-mentioned-by-the-user-space\SpaceMission\bin\Debug\net9.0\SpaceMission.deps.json
+C:\Users\zerko\Documents\Codex\2026-05-11\files-mentioned-by-the-user-space\SpaceMission\bin\Debug\net9.0\SpaceMission.runtimeconfig.json
+C:\Users\zerko\Documents\Codex\2026-05-11\files-mentioned-by-the-user-space\SpaceMission\bin\Debug\net9.0\SpaceMission.dll
+C:\Users\zerko\Documents\Codex\2026-05-11\files-mentioned-by-the-user-space\SpaceMission\bin\Debug\net9.0\SpaceMission.pdb
+C:\Users\zerko\Documents\Codex\2026-05-11\files-mentioned-by-the-user-space\SpaceMission\obj\Debug\net9.0\SpaceMission.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zerko\Documents\Codex\2026-05-11\files-mentioned-by-the-user-space\SpaceMission\obj\Debug\net9.0\SpaceMission.AssemblyInfoInputs.cache
+C:\Users\zerko\Documents\Codex\2026-05-11\files-mentioned-by-the-user-space\SpaceMission\obj\Debug\net9.0\SpaceMission.AssemblyInfo.cs
+C:\Users\zerko\Documents\Codex\2026-05-11\files-mentioned-by-the-user-space\SpaceMission\obj\Debug\net9.0\SpaceMission.csproj.CoreCompileInputs.cache
+C:\Users\zerko\Documents\Codex\2026-05-11\files-mentioned-by-the-user-space\SpaceMission\obj\Debug\net9.0\SpaceMission.dll
+C:\Users\zerko\Documents\Codex\2026-05-11\files-mentioned-by-the-user-space\SpaceMission\obj\Debug\net9.0\refint\SpaceMission.dll
+C:\Users\zerko\Documents\Codex\2026-05-11\files-mentioned-by-the-user-space\SpaceMission\obj\Debug\net9.0\SpaceMission.pdb
+C:\Users\zerko\Documents\Codex\2026-05-11\files-mentioned-by-the-user-space\SpaceMission\obj\Debug\net9.0\SpaceMission.genruntimeconfig.cache
+C:\Users\zerko\Documents\Codex\2026-05-11\files-mentioned-by-the-user-space\SpaceMission\obj\Debug\net9.0\ref\SpaceMission.dll
